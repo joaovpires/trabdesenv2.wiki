@@ -1,7 +1,7 @@
 # PROJETO DESENVOLVIMENTO DE SISTEMAS II
 
 ## Tema do Projeto
-Sistema de hospedagem, em que as pessoas possam anunciar seus espaços disponíveis e/ou realizar reservas.
+Sistema de reservas de propriedades por um período estipulado, em que as pessoas possam anunciar seus espaços disponíveis, e negociar diretamente com o proprietário.
 
 
 ## Integrantes
