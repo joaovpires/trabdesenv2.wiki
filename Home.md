@@ -1,7 +1,7 @@
 # PROJETO DESENVOLVIMENTO DE SISTEMAS II
 
 ## Tema do Projeto
-Sistema de reservas de propriedades por um período estipulado, em que as pessoas podem anunciar seus espaços disponíveis, e alugar uma casa ou uma chácara para passar um feriado por exemplo, negociando diretamente com o proprietário.
+Sistema de reservas de propriedades por um período estipulado, em que as pessoas podem anunciar seus espaços disponíveis, e alugar uma casa ou uma chácara para passar um feriado por exemplo. Os proprietários que quiserem anunciar, terão que atender requisitos de qualidade e higiene. O anúncio deve conter o endereço, valor da locação e imagens do local. Os anúncios terão avaliações, que demonstram se o atendimento foi bem feito e a expectativa do reservista atingida. Esse parâmetro pode servir como um "rating", que pode ser uma forma do reservista ter confiança e trasnparência.
 
 ## Integrantes
 ### João Victor Pires
