@@ -14,7 +14,9 @@ Sou Vitor Kenzo Kuwabara, 20 anos, curso Sistemas de Informação e trabalho com
 
 ## Diagramas
 Diagrama de classes do projeto até o momento:
-![diagrama de classes](https://user-images.githubusercontent.com/100202981/158275384-1d20444e-5d0b-4483-9892-389d3959a359.jpeg)
+![diagrama de classes - sistema de reservas v2.pdf](https://github.com/joaovpires/trabdesenv2/files/8319797/diagrama.de.classes.-.sistema.de.reservas.v2.pdf)
 
 Diagrama de atividades do projeto até o momento:
-![diagrama de atividades](https://user-images.githubusercontent.com/100202981/158275381-ecb9775e-2fb4-4ea4-a39f-b7e4264fb584.jpeg)
+![diagrama de atividades - sistema de reservas v2.pdf](https://github.com/joaovpires/trabdesenv2/files/8319798/diagrama.de.atividades.-.sistema.de.reservas.v2.pdf)
+
+
