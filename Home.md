@@ -5,7 +5,7 @@ Sistema de reservas de propriedades por um período estipulado, em que as pessoa
 
 ## Integrantes
 ### João Victor Pires
-Sou João Victor Pires, tenho 18 anos, curso Sistemas de Informação e trabalho na área de front-end na SulAmérica, com experiência em ReactJS, Javascript, CSS e HTML.
+Sou João Victor Pires, tenho 19 anos, curso o terceiro semestre de Sistemas de Informação e trabalho na área de front-end na SulAmérica, com experiência em ReactJS, Javascript, CSS e HTML.
 ### Nicolly Scheitel Bessa
 Sou Nicolly Scheitel Bessa, tenho 18 anos e estou cursando o terceiro semestre de Sistemas de Informação. Sem experiências profissionais, estou em processo de qualificação
 ### Vitor Kenzo Kuwabara
