@@ -12,17 +12,17 @@ Sou Nicolly Scheitel Bessa, tenho 18 anos e estou cursando o terceiro semestre d
 Sou Vitor Kenzo Kuwabara, 20 anos, curso Sistemas de Informação e trabalho como Escriturário para a área de Tecnologia da Informação (T.I.) no Banco do Brasil, com experiência em Python, HTML, Java, Javascript, CSS e PHP.
 
 
-### Diagramas
-##Diagrama de classes de domínio do projeto até o momento:
+## Diagramas
+# Diagrama de classes de domínio do projeto até o momento:
 ![diagrama de classes - sistema de reservas v2](https://user-images.githubusercontent.com/100202981/159380823-3ad71789-75a3-4deb-be2b-42898f0f6337.png)
 
-##Diagrama de atividades do projeto até o momento:
+# Diagrama de atividades do projeto até o momento:
 ![diagrama de atividades - sistema de reservas v2](https://user-images.githubusercontent.com/100202981/159380845-1348d592-1cd6-46fc-a3e5-decc5d4ef485.png)
 
-##Diagrama de casos de uso do projeto até o momento:
+# Diagrama de casos de uso do projeto até o momento:
 ![Diagrama em branco (2)](https://user-images.githubusercontent.com/100202981/161180976-447fb398-d2dc-4c49-a8b0-baf15094b727.png)
 
-##Especificações dos casos de uso: 
+# Especificações dos casos de uso: 
 
 Cria anúncio e Tira fotos da propriedade- Vitor:
 ![image](https://user-images.githubusercontent.com/100202981/161181390-9ab11276-1a1a-4081-809d-5951fef9efc2.png)
