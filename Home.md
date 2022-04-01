@@ -12,12 +12,37 @@ Sou Nicolly Scheitel Bessa, tenho 18 anos e estou cursando o terceiro semestre d
 Sou Vitor Kenzo Kuwabara, 20 anos, curso Sistemas de Informação e trabalho como Escriturário para a área de Tecnologia da Informação (T.I.) no Banco do Brasil, com experiência em Python, HTML, Java, Javascript, CSS e PHP.
 
 
-## Diagramas
-Diagrama de classes de domínio do projeto até o momento:
+### Diagramas
+##Diagrama de classes de domínio do projeto até o momento:
 ![diagrama de classes - sistema de reservas v2](https://user-images.githubusercontent.com/100202981/159380823-3ad71789-75a3-4deb-be2b-42898f0f6337.png)
 
-Diagrama de atividades do projeto até o momento:
+##Diagrama de atividades do projeto até o momento:
 ![diagrama de atividades - sistema de reservas v2](https://user-images.githubusercontent.com/100202981/159380845-1348d592-1cd6-46fc-a3e5-decc5d4ef485.png)
+
+##Diagrama de casos de uso do projeto até o momento:
+![Diagrama em branco (2)](https://user-images.githubusercontent.com/100202981/161180976-447fb398-d2dc-4c49-a8b0-baf15094b727.png)
+
+##Especificações dos casos de uso: 
+
+Cria anúncio e Tira fotos da propriedade- Vitor:
+![image](https://user-images.githubusercontent.com/100202981/161181390-9ab11276-1a1a-4081-809d-5951fef9efc2.png)
+![image](https://user-images.githubusercontent.com/100202981/161181515-22fe2d1b-dce8-4715-a1b9-39d7adf35876.png)
+
+![image](https://user-images.githubusercontent.com/100202981/161181250-251fdad0-8168-4fe5-a865-29237d98e10c.png)
+
+
+Busca propriedade e Faz reserva - Nicolly:
+![image](https://user-images.githubusercontent.com/100202981/161181779-41979b3b-1fce-41d8-a814-af8b12cf2534.png)
+![image](https://user-images.githubusercontent.com/100202981/161181961-a3e3dc59-ee82-4f88-a978-522a3081dd5e.png)
+
+![image](https://user-images.githubusercontent.com/100202981/161181979-91942636-04f4-4f46-9bc4-ac70f0aa03e4.png)
+![image](https://user-images.githubusercontent.com/100202981/161182029-f83016fc-0e27-4c3b-b914-4eb86b716b1e.png)
+
+
+
+
+
+
 
 
 
