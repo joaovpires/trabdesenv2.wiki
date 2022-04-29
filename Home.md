@@ -20,7 +20,7 @@ Sou Vitor Kenzo Kuwabara, 20 anos, curso Sistemas de Informação e trabalho com
 ![diagrama de atividades - sistema de reservas v2](https://user-images.githubusercontent.com/100202981/159380845-1348d592-1cd6-46fc-a3e5-decc5d4ef485.png)
 
 ### Diagrama de casos de uso do projeto até o momento:
-![Diagrama em branco (2)](https://user-images.githubusercontent.com/100202981/161180976-447fb398-d2dc-4c49-a8b0-baf15094b727.png)
+![casos de uso - sist de reservas](https://user-images.githubusercontent.com/100202981/166075407-6dd8e418-c5f2-4edb-abdb-10794948d77e.png)
 
 ### Especificações dos casos de uso: 
 
