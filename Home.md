@@ -38,6 +38,9 @@ Busca propriedade e Faz reserva - Nicolly:
 ![image](https://user-images.githubusercontent.com/100202981/161181979-91942636-04f4-4f46-9bc4-ac70f0aa03e4.png)
 ![image](https://user-images.githubusercontent.com/100202981/161182029-f83016fc-0e27-4c3b-b914-4eb86b716b1e.png)
 
+![image](https://user-images.githubusercontent.com/100202981/166120055-ca12a09f-60dd-403b-a495-59f12ef4b6a9.png)
+
+
 
 Faz pagamento e Avalia o anúncio - João:
 ![image](https://user-images.githubusercontent.com/100202981/166115604-a4c2bbe4-f678-44b5-bc3e-2387800de174.png)
@@ -47,6 +50,7 @@ Faz pagamento e Avalia o anúncio - João:
 ![image](https://user-images.githubusercontent.com/100202981/161183228-4eb1806f-76d3-4406-bd9e-d015b2da9622.png)
 ![image](https://user-images.githubusercontent.com/100202981/161183281-e9750ad8-0758-4408-a3d5-1e7b1471c768.png)
 
+![diagrama de seq v1 drawio](https://user-images.githubusercontent.com/100202981/166120453-4e3dc4cd-dec1-45ff-a87d-4f12e2541f0c.png)
 
 ### Link do protótipo no figma para melhor visualização
 https://www.figma.com/file/mL3ho9IpQkQBk5SHETkDnS/Untitled?node-id=0%3A1
