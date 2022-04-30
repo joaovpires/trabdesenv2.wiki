@@ -52,6 +52,13 @@ Faz pagamento e Avalia o anúncio - João:
 https://www.figma.com/file/mL3ho9IpQkQBk5SHETkDnS/Untitled?node-id=0%3A1
 
 
+### Diagrama de sequência - reservista
+![diagrama de seq v1 reservista drawio](https://user-images.githubusercontent.com/100202981/166119589-2f5a6236-0fe3-4417-9d26-f9fd67164331.png)
+
+### Diagrama de sequência - proprietário
+![diagrama de seq v1 anunciante drawio (1)](https://user-images.githubusercontent.com/100202981/166119608-63f5dabd-1672-4338-8994-f45fc23f96e7.png)
+
+
 
 
 
