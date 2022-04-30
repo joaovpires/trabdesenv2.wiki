@@ -25,8 +25,8 @@ Sou Vitor Kenzo Kuwabara, 20 anos, curso Sistemas de Informação e trabalho com
 ### Especificações dos casos de uso: 
 
 Cria anúncio e Tira fotos da propriedade- Vitor:
-![image](https://user-images.githubusercontent.com/100202981/161181390-9ab11276-1a1a-4081-809d-5951fef9efc2.png)
-![image](https://user-images.githubusercontent.com/100202981/161181515-22fe2d1b-dce8-4715-a1b9-39d7adf35876.png)
+![image](https://user-images.githubusercontent.com/100202981/166115751-e0a84bf9-d893-451a-84d3-37ee5d902dd9.png)
+![image](https://user-images.githubusercontent.com/100202981/166115848-22793442-d49d-4f30-85a1-5bb93ff6208f.png)
 
 ![image](https://user-images.githubusercontent.com/100202981/161181250-251fdad0-8168-4fe5-a865-29237d98e10c.png)
 
