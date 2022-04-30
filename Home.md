@@ -40,9 +40,9 @@ Busca propriedade e Faz reserva - Nicolly:
 
 
 Faz pagamento e Avalia o anúncio - João:
-![image](https://user-images.githubusercontent.com/100202981/161183094-942f1f34-13e7-4408-9d5f-424256253a66.png)
-![image](https://user-images.githubusercontent.com/100202981/161183138-cb707540-5909-43c6-a825-82d84178304a.png)
-![image](https://user-images.githubusercontent.com/100202981/161183173-7369b039-293e-47a9-939d-91e944a320ba.png)
+![image](https://user-images.githubusercontent.com/100202981/166115604-a4c2bbe4-f678-44b5-bc3e-2387800de174.png)
+![image](https://user-images.githubusercontent.com/100202981/166115611-93905912-82b1-4eb5-9485-fe5000e2a1e7.png)
+![image](https://user-images.githubusercontent.com/100202981/166115616-22b22516-6d74-49ec-817a-4ff5e1ef09af.png)
 
 ![image](https://user-images.githubusercontent.com/100202981/161183228-4eb1806f-76d3-4406-bd9e-d015b2da9622.png)
 ![image](https://user-images.githubusercontent.com/100202981/161183281-e9750ad8-0758-4408-a3d5-1e7b1471c768.png)
