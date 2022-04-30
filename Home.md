@@ -32,8 +32,8 @@ Cria anúncio e Tira fotos da propriedade- Vitor:
 
 
 Busca propriedade e Faz reserva - Nicolly:
-![image](https://user-images.githubusercontent.com/100202981/161181779-41979b3b-1fce-41d8-a814-af8b12cf2534.png)
-![image](https://user-images.githubusercontent.com/100202981/161181961-a3e3dc59-ee82-4f88-a978-522a3081dd5e.png)
+![image](https://user-images.githubusercontent.com/100202981/166115322-0d0e2ecf-fed0-48b0-98a7-ec89c2365646.png)
+![image](https://user-images.githubusercontent.com/100202981/166115334-f0dbac46-a90b-4682-9b4d-59a93d94c23a.png)
 
 ![image](https://user-images.githubusercontent.com/100202981/161181979-91942636-04f4-4f46-9bc4-ac70f0aa03e4.png)
 ![image](https://user-images.githubusercontent.com/100202981/161182029-f83016fc-0e27-4c3b-b914-4eb86b716b1e.png)
