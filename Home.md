@@ -40,6 +40,7 @@ Busca propriedade e Faz reserva - Nicolly:
 
 ![image](https://user-images.githubusercontent.com/100202981/166120055-ca12a09f-60dd-403b-a495-59f12ef4b6a9.png)
 
+![image](https://user-images.githubusercontent.com/100202981/167314196-da0ff82e-fa39-4b3c-8a87-4742ff11d32e.png)
 
 
 Faz pagamento e Avalia o anúncio - João:
