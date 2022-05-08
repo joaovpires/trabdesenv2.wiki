@@ -52,6 +52,8 @@ Faz pagamento e Avalia o anúncio - João:
 
 ![diagrama de seq v1 drawio](https://user-images.githubusercontent.com/100202981/166120453-4e3dc4cd-dec1-45ff-a87d-4f12e2541f0c.png)
 
+![image](https://user-images.githubusercontent.com/100202981/167313791-f67f797b-8d38-4639-9564-171cb87d322b.png)
+
 ### Link do protótipo no figma para melhor visualização
 https://www.figma.com/file/mL3ho9IpQkQBk5SHETkDnS/Untitled?node-id=0%3A1
 
