@@ -22,26 +22,6 @@ Sou Vitor Kenzo Kuwabara, 20 anos, curso Sistemas de Informação e trabalho com
 ### Diagrama de casos de uso do projeto até o momento:
 ![casos de uso - sist de reservas](https://user-images.githubusercontent.com/100202981/166075407-6dd8e418-c5f2-4edb-abdb-10794948d77e.png)
 
-### Especificações dos casos de uso: 
-
-Cria anúncio e Tira fotos da propriedade- Vitor:
-![image](https://user-images.githubusercontent.com/100202981/166115751-e0a84bf9-d893-451a-84d3-37ee5d902dd9.png)
-![image](https://user-images.githubusercontent.com/100202981/166115848-22793442-d49d-4f30-85a1-5bb93ff6208f.png)
-
-![image](https://user-images.githubusercontent.com/100202981/161181250-251fdad0-8168-4fe5-a865-29237d98e10c.png)
-
-
-Busca propriedade e Faz reserva - Nicolly:
-![image](https://user-images.githubusercontent.com/100202981/166115322-0d0e2ecf-fed0-48b0-98a7-ec89c2365646.png)
-![image](https://user-images.githubusercontent.com/100202981/166115334-f0dbac46-a90b-4682-9b4d-59a93d94c23a.png)
-
-![image](https://user-images.githubusercontent.com/100202981/161181979-91942636-04f4-4f46-9bc4-ac70f0aa03e4.png)
-![image](https://user-images.githubusercontent.com/100202981/161182029-f83016fc-0e27-4c3b-b914-4eb86b716b1e.png)
-
-![image](https://user-images.githubusercontent.com/100202981/166120055-ca12a09f-60dd-403b-a495-59f12ef4b6a9.png)
-
-![image](https://user-images.githubusercontent.com/100202981/167314196-da0ff82e-fa39-4b3c-8a87-4742ff11d32e.png)
-
 ### Link do protótipo no figma para melhor visualização
 https://www.figma.com/file/mL3ho9IpQkQBk5SHETkDnS/Untitled?node-id=0%3A1
 
