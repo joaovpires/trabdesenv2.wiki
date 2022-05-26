@@ -51,7 +51,7 @@ Faz pagamento e Avalia o anúncio - João:
 ![image](https://user-images.githubusercontent.com/100202981/161183228-4eb1806f-76d3-4406-bd9e-d015b2da9622.png)
 ![image](https://user-images.githubusercontent.com/100202981/161183281-e9750ad8-0758-4408-a3d5-1e7b1471c768.png)
 
-![diagrama de seq v1 drawio](https://user-images.githubusercontent.com/100202981/166120453-4e3dc4cd-dec1-45ff-a87d-4f12e2541f0c.png)
+![image](https://user-images.githubusercontent.com/100202981/170518591-c420e145-e7f0-4907-bc58-84aff0836db7.png)
 
 ![image](https://user-images.githubusercontent.com/100202981/167313791-f67f797b-8d38-4639-9564-171cb87d322b.png)
 
