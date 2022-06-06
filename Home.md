@@ -26,7 +26,7 @@ Sou Vitor Kenzo Kuwabara, 20 anos, curso Sistemas de Informação e trabalho com
 ![image](https://user-images.githubusercontent.com/100202981/170578274-4d24d96d-213c-42e4-8b24-7ef1cd8cd83c.png)
 
 ### Diagrama de componentes do projeto até o momento:
-![image](https://user-images.githubusercontent.com/100202981/170587717-3fd38b12-35dd-451f-a0e2-131088445316.png)
+![image](https://user-images.githubusercontent.com/100202981/172262462-2c0622a6-fcc5-47f8-a363-ae035dccd3e3.png)
 
 ### Link do protótipo no figma para melhor visualização
 https://www.figma.com/file/mL3ho9IpQkQBk5SHETkDnS/Untitled?node-id=0%3A1
